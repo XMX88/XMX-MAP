@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>XMX MAP — Map Prototype</title>
+    <link href="https://unpkg.com/maplibre-gl@2.4.0/dist/maplibre-gl.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="appHeader">
+      <div class="brand">
+        <div class="logo">XMX</div>
+        <div class="appTitle">XMX MAP</div>
+      </div>
+      <div class="headerActions">
+        <button id="legendToggle" title="Toggle legend">☰</button>
+      </div>
+    </header>
+
+    <aside id="controls" class="collapsed">
+      <div class="searchRow">
+        <input id="search" placeholder="Search place or address" />
+        <button id="searchBtn">Search</button>
+      </div>
+      <div class="quickButtons">
+        <button id="setStart">Set Start</button>
+        <button id="setEnd">Set End</button>
+        <button id="buildRoute">Route</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+      <div id="results" class="results"></div>
+      <div class="attribution">© OpenStreetMap contributors</div>
+      <div id="about" class="aboutBox">
+        <h3>About Us</h3>
+        <p>This map was developed by Oreoluwa Seyifunmi Kolawole.</p>
+      </div>
+    </aside>
+
+    <main id="map"></main>
+
+    <script src="https://unpkg.com/maplibre-gl@2.4.0/dist/maplibre-gl.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
